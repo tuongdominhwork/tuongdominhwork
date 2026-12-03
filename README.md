@@ -12,10 +12,9 @@ I am a Computer Science student at **MIPT**, one of the leading technical univer
 
 Beyond coding, I have a deep passion for **photography, design, and video editing** — which naturally shapes my aesthetic sense and user-centered thinking in web development.
 
-Currently, I am pursuing the path of becoming a **FullStack Engineer with AI Engineering capabilities**, focusing on building **modern, intelligent, and visually engaging web applications**.
-
 I am particularly interested in:
 
+- AI research / Computer vision application
 - AI-powered applications  
 - LLM-based products  
 - RAG systems & embeddings  
